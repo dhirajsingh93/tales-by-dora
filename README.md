@@ -11,9 +11,9 @@ A complete, world-class redesign and full-stack development of the **TalesByDora
 
 * **Brand**: TalesByDora (Tales by Dora)
 * **Founder**: Kapil Kumar
-* **Registered Office**: Assotech Business Cresterra, Sector 135, Noida - 201301, Uttar Pradesh, India
+* **Registered Office**: Demo Luxury Studio, Suite 402, Connaught Place, New Delhi - 110001, India
 * **Concierge Phone / WhatsApp**: `+91 93549 10181`
-* **Official Email**: `info@talesbydora.com`
+* **Official Email**: `demo@talesbydora.com`
 * **Rating**: 4.9 / 5.0 based on 250+ organic global traveler reviews (*Tales by Dreamer*)
 * **Sustainability Covenant ("Plant a Tree")**: 10 indigenous trees planted at the traveler's destination for every single booking, complete with verified GPS coordinates and digital certificate.
 * **Women Empowerment**: Powered by a heavily women-led remote-first workforce across India, providing flexible leadership and operational opportunities for returning professionals.

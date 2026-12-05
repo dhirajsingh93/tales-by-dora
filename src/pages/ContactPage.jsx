@@ -71,7 +71,7 @@ export default function ContactPage() {
     <div className="min-h-screen bg-[#F7F4ED] text-[#242622]">
       <SEOHead
         title="Contact Our Private Travel Concierge"
-        description="Connect with TalesByDora private travel designers. Located at Assotech Business Cresterra, Noida. Call +91 93549 10181 or email info@talesbydora.com."
+        description="Connect with TalesByDora private travel designers. Located at Demo Luxury Studio, New Delhi. Call +91 93549 10181 or email demo@talesbydora.com."
       />
 
       {/* Header Banner */}
@@ -168,10 +168,10 @@ export default function ContactPage() {
                       Headquarters
                     </p>
                     <p className="font-serif text-base text-[#142D27] font-medium leading-snug">
-                      Assotech Business Cresterra
+                      Demo Luxury Studio
                     </p>
                     <p className="text-xs text-[#242622]/70 mt-1">
-                      Sector 135, Noida - 201301, Uttar Pradesh, India
+                      Suite 402, Connaught Place, New Delhi - 110001, India
                     </p>
                   </div>
                 </div>

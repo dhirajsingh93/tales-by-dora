@@ -185,11 +185,11 @@ export default function AboutPage() {
             Verified Headquarters
           </span>
           <h2 className="font-serif text-3xl text-[#142D27]">
-            Assotech Business Cresterra
+            Demo Luxury Studio
           </h2>
           <p className="text-xs text-[#242622]/70 leading-relaxed max-w-lg mx-auto">
-            Sector 135, Noida - 201301, Uttar Pradesh, India. <br />
-            Official Registered Email: <a href="mailto:info@talesbydora.com" className="text-[#C6A875] underline">info@talesbydora.com</a> | 
+            Suite 402, Connaught Place, New Delhi - 110001, India. <br />
+            Official Registered Email: <a href="mailto:demo@talesbydora.com" className="text-[#C6A875] underline">demo@talesbydora.com</a> | 
             Concierge Line: <a href="tel:+919354910181" className="text-[#C6A875] underline">+91 93549 10181</a>
           </p>
 

@@ -24,7 +24,7 @@ export default function PrivacyPolicyPage() {
             Privacy & Data Governance
           </h1>
           <p className="text-xs text-[#E9E2D5]/70">
-            Last Updated: November 2026 • TalesByDora (Assotech Business Cresterra, Noida, India)
+            Last Updated: November 2026 • TalesByDora (Demo Luxury Studio, New Delhi, India)
           </p>
         </div>
       </section>
@@ -81,9 +81,9 @@ export default function PrivacyPolicyPage() {
             For any questions, data access requests, or deletion inquiries regarding your personal information, please write to us at:
           </p>
           <p className="font-mono text-xs text-[#142D27] pt-1">
-            Email: <a href="mailto:info@talesbydora.com" className="text-[#C6A875] underline">info@talesbydora.com</a> <br />
+            Email: <a href="mailto:demo@talesbydora.com" className="text-[#C6A875] underline">demo@talesbydora.com</a> <br />
             Attention: Privacy & Compliance Officer <br />
-            TalesByDora, Assotech Business Cresterra, Sec-135, Noida - 201301, India.
+            TalesByDora, Demo Luxury Studio, Suite 402, Connaught Place, New Delhi - 110001, India.
           </p>
         </div>
       </section>

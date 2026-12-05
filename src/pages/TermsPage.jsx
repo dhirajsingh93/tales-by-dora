@@ -24,7 +24,7 @@ export default function TermsPage() {
             Terms of Service & Booking Conditions
           </h1>
           <p className="text-xs text-[#E9E2D5]/70">
-            TalesByDora (Assotech Business Cresterra, Sector 135, Noida, Uttar Pradesh 201301, India)
+            TalesByDora (Demo Luxury Studio, Suite 402, Connaught Place, New Delhi - 110001, India)
           </p>
         </div>
       </section>
@@ -69,7 +69,7 @@ export default function TermsPage() {
         <div className="p-6 bg-white rounded-2xl border border-[#E9E2D5] space-y-2">
           <h2 className="font-serif text-xl text-[#142D27] font-semibold">6. Jurisdiction & Dispute Resolution</h2>
           <p>
-            These terms are governed by and construed in accordance with the laws of India. Any disputes arising under or in connection with these terms shall be subject to the exclusive jurisdiction of the competent courts in Noida / Gautam Buddha Nagar, Uttar Pradesh, India.
+            These terms are governed by and construed in accordance with the laws of India. Any disputes arising under or in connection with these terms shall be subject to the exclusive jurisdiction of the competent courts in New Delhi, India.
           </p>
         </div>
       </section>

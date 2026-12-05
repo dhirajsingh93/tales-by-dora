@@ -9,8 +9,8 @@ export const brandInfo = {
     phoneDisplay: "+91 93549 10181",
     whatsapp: "919354910181",
     secondaryWhatsapp: "919354910181",
-    email: "info@talesbydora.com",
-    address: "Assotech Business Cresterra, Sector 135, Noida - 201301, India",
+    email: "demo@talesbydora.com",
+    address: "Demo Luxury Studio, Suite 402, Connaught Place, New Delhi - 110001, India",
     workingHours: "Mon - Sat: 9:30 AM – 7:30 PM IST (24/7 Concierge for active travelers)"
   },
   socials: {
