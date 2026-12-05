@@ -1,0 +1,21 @@
+[
+  {
+    "id": "TBD-716774",
+    "source": "Smart Travel Planner",
+    "destination": "Maldives",
+    "travelType": "Honeymoon",
+    "departureDate": "Flexible",
+    "returnDate": "Flexible",
+    "travelers": "2 Adults",
+    "budget": "Luxury Tier",
+    "contact": {
+      "name": "Dr. Arjun Kapur",
+      "email": "arjun@kapur.org",
+      "phone": "+919876543210"
+    },
+    "notes": "",
+    "status": "Received",
+    "assignedConcierge": "Senior Private Travel Designer",
+    "createdAt": "2026-11-12T16:58:36.774Z"
+  }
+]
