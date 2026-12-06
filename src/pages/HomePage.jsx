@@ -1,6 +1,7 @@
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, Compass, Shield, HeartHandshake, Trees, Sparkles, ChevronDown, Award, Globe, ArrowUpRight } from 'lucide-react';
+import { ArrowRight, Compass, Shield, HeartHandshake, Trees, Sparkles, ChevronDown, ChevronLeft, ChevronRight, Award, Globe, ArrowUpRight } from 'lucide-react';
+import { AnimatePresence, motion } from 'framer-motion';
 import SEOHead from '../components/SEOHead';
 import DestinationCard from '../components/DestinationCard';
 import DestinationMap from '../components/DestinationMap';
@@ -14,7 +15,59 @@ import { experiences } from '../data/experiences';
 import { stories } from '../data/stories';
 import { brandInfo } from '../data/brandInfo';
 
+const heroSlides = [
+  {
+    image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=2400&q=85",
+    alt: "Secluded luxury tropical lagoon in Maldives",
+    coordinates: "Atoll 03°12'N, 73°13'E • Maldives",
+    badge: "Curated International Luxury"
+  },
+  {
+    image: "https://images.unsplash.com/photo-1530122037265-a5f1f91d3b99?auto=format&fit=crop&w=2400&q=85",
+    alt: "Swiss Alps panoramic mountain sanctuary",
+    coordinates: "Zermatt 46°49'N, 08°13'E • Switzerland",
+    badge: "Alpine Grandeur & Private Chalets"
+  },
+  {
+    image: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=2400&q=85",
+    alt: "Sacred emerald jungle canopies in Bali",
+    coordinates: "Ubud 08°20'S, 115°05'E • Bali",
+    badge: "Soulful Rainforest Retreats"
+  },
+  {
+    image: "https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=2400&q=85",
+    alt: "Sunlit cliffs along the Amalfi Coast, Italy",
+    coordinates: "Amalfi 40°38'N, 14°36'E • Italy",
+    badge: "La Dolce Vita & Coastal Villas"
+  },
+  {
+    image: "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=2400&q=85",
+    alt: "Dubai skyline and golden desert horizon",
+    coordinates: "Palm 25°12'N, 55°16'E • Dubai",
+    badge: "Arabian Opulence & Desert Escapes"
+  }
+];
+
 export default function HomePage({ onOpenAI }) {
+  const [currentSlide, setCurrentSlide] = useState(0);
+
+  useEffect(() => {
+    const timer = setInterval(() => {
+      setCurrentSlide((prev) => (prev + 1) % heroSlides.length);
+    }, 2000);
+    return () => clearInterval(timer);
+  }, [currentSlide]);
+
+  const prevSlide = () => {
+    setCurrentSlide((prev) => (prev === 0 ? heroSlides.length - 1 : prev - 1));
+  };
+
+  const nextSlide = () => {
+    setCurrentSlide((prev) => (prev + 1) % heroSlides.length);
+  };
+
+  const activeSlide = heroSlides[currentSlide];
+
   return (
     <div className="min-h-screen bg-[#F7F4ED] text-[#242622]">
       <SEOHead
@@ -23,31 +76,38 @@ export default function HomePage({ onOpenAI }) {
       />
 
       {/* ========================================================
-          1. CINEMATIC HERO SECTION
+          1. CINEMATIC HERO SLIDER SECTION (2s Auto-Slide)
          ======================================================== */}
       <section className="relative h-screen min-h-[700px] flex items-center justify-center overflow-hidden bg-[#0D211D]">
-        {/* Cinematic Background Image with Zoom effect */}
+        {/* Cinematic Background Slider with Smooth Crossfade & Subtle Zoom */}
         <div className="absolute inset-0 z-0">
-          <img
-            src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=2400&q=85"
-            alt="Secluded luxury tropical lagoon"
-            className="w-full h-full object-cover scale-105 animate-pulse-slow filter brightness-[0.75] contrast-[1.08]"
-          />
+          <AnimatePresence mode="sync">
+            <motion.img
+              key={activeSlide.image}
+              src={activeSlide.image}
+              alt={activeSlide.alt}
+              initial={{ opacity: 0, scale: 1.08 }}
+              animate={{ opacity: 1, scale: 1.02 }}
+              exit={{ opacity: 0 }}
+              transition={{ opacity: { duration: 0.9, ease: 'easeInOut' }, scale: { duration: 2.5, ease: 'easeOut' } }}
+              className="absolute inset-0 w-full h-full object-cover filter brightness-[0.75] contrast-[1.08]"
+            />
+          </AnimatePresence>
           {/* Subtle Dark Luxury Gradients */}
-          <div className="absolute inset-0 bg-gradient-to-t from-[#0D211D] via-[#0D211D]/30 to-black/60" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#0D211D] via-[#0D211D]/30 to-black/60 z-[1]" />
         </div>
 
         {/* Floating Travel Coordinates & Location Stamp */}
-        <div className="absolute top-28 left-6 sm:left-12 z-10 hidden sm:flex items-center space-x-3 text-[11px] tracking-[0.25em] uppercase text-[#E9E2D5]/70 font-mono">
+        <div className="absolute top-28 left-6 sm:left-12 z-10 hidden sm:flex items-center space-x-3 text-[11px] tracking-[0.25em] uppercase text-[#E9E2D5]/80 font-mono">
           <div className="w-2 h-2 rounded-full bg-[#C6A875] animate-ping" />
-          <span>Atoll 03°12'N, 73°13'E • Indian Ocean</span>
+          <span>{activeSlide.coordinates}</span>
         </div>
 
         {/* Hero Content */}
         <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-[#F7F4ED] space-y-6 pt-16">
           <div className="inline-flex items-center space-x-2 text-xs uppercase tracking-[0.3em] font-medium text-[#C6A875] bg-[#0D211D]/70 px-4 py-1.5 rounded-full border border-[#C6A875]/30 backdrop-blur-md">
             <Sparkles className="w-3.5 h-3.5 text-[#C6A875]" />
-            <span>Curated International Luxury</span>
+            <span>{activeSlide.badge}</span>
           </div>
 
           <h1 className="font-serif text-4xl sm:text-6xl md:text-7xl lg:text-8xl tracking-tight leading-[1.08] text-[#F7F4ED]">
@@ -78,8 +138,42 @@ export default function HomePage({ onOpenAI }) {
           </div>
         </div>
 
+        {/* Slider Controls: Dots & Arrows */}
+        <div className="absolute bottom-8 left-6 sm:left-12 z-10 flex items-center space-x-3">
+          <button
+            onClick={prevSlide}
+            aria-label="Previous slide"
+            className="w-8 h-8 rounded-full border border-[#C6A875]/40 bg-[#0D211D]/60 text-[#C6A875] hover:bg-[#C6A875] hover:text-[#0D211D] flex items-center justify-center transition-colors backdrop-blur-sm"
+          >
+            <ChevronLeft className="w-4 h-4" />
+          </button>
+
+          <div className="flex items-center space-x-2">
+            {heroSlides.map((slide, idx) => (
+              <button
+                key={slide.coordinates}
+                onClick={() => setCurrentSlide(idx)}
+                aria-label={`Go to slide ${idx + 1}`}
+                className={`h-1.5 rounded-full transition-all duration-300 ${
+                  currentSlide === idx
+                    ? 'w-7 bg-[#C6A875]'
+                    : 'w-2 bg-[#E9E2D5]/40 hover:bg-[#E9E2D5]/70'
+                }`}
+              />
+            ))}
+          </div>
+
+          <button
+            onClick={nextSlide}
+            aria-label="Next slide"
+            className="w-8 h-8 rounded-full border border-[#C6A875]/40 bg-[#0D211D]/60 text-[#C6A875] hover:bg-[#C6A875] hover:text-[#0D211D] flex items-center justify-center transition-colors backdrop-blur-sm"
+          >
+            <ChevronRight className="w-4 h-4" />
+          </button>
+        </div>
+
         {/* Animated Scroll Indicator */}
-        <div className="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center space-y-2 text-[#E9E2D5]/70">
+        <div className="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 hidden sm:flex flex-col items-center space-y-2 text-[#E9E2D5]/70">
           <span className="text-[10px] tracking-[0.25em] uppercase">Scroll to Discover</span>
           <div className="w-5 h-9 rounded-full border border-[#C6A875]/40 flex items-start justify-center p-1">
             <div className="w-1 h-2 rounded-full bg-[#C6A875] animate-bounce" />
