@@ -164,7 +164,7 @@ export default function Navbar({ onOpenAI }) {
 
           {/* Mobile Menu & AI triggers */}
           <div className="flex items-center space-x-3 lg:hidden">
-            {/* <button
+             <button
               onClick={onOpenAI}
               className="p-2 text-[#C6A875] border border-[#C6A875]/30 rounded-full"
               aria-label="AI Concierge"
@@ -177,7 +177,7 @@ export default function Navbar({ onOpenAI }) {
               aria-label="Toggle navigation menu"
             >
               {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
-            </button> */}
+            </button> 
           </div>
         </div>
       </header>
