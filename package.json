@@ -6,15 +6,11 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview",
-    "server": "node server/index.js",
-    "start": "node server/index.js"
+    "preview": "vite preview"
   },
   "dependencies": {
     "canvas-confetti": "^1.9.4",
     "clsx": "^2.1.1",
-    "cors": "^2.8.5",
-    "express": "^4.21.2",
     "framer-motion": "^12.4.7",
     "lucide-react": "^1.16.0",
     "react": "^18.3.1",
@@ -30,4 +26,3 @@
     "vite": "^6.2.0"
   }
 }
-

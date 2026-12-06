@@ -40,11 +40,11 @@ export default function WhatsAppFloating() {
       )}
 
       <div className="flex items-center space-x-2">
-        {!isOpen && (
-          <span className="hidden md:inline-block bg-[#0D211D]/90 text-[#F7F4ED] text-xs px-3 py-1.5 rounded-full border border-[#C6A875]/30 shadow-lg backdrop-blur-sm tracking-wide">
-            Chat with Concierge
-          </span>
-        )}
+        {/* {!isOpen && (
+        //   <span className="hidden md:inline-block bg-[#0D211D]/90 text-[#F7F4ED] text-xs px-3 py-1.5 rounded-full border border-[#C6A875]/30 shadow-lg backdrop-blur-sm tracking-wide">
+        //     Chat with Concierge
+        //   </span>
+        )} */}
         <button
           onClick={() => setIsOpen(!isOpen)}
           aria-label="Open WhatsApp Concierge"

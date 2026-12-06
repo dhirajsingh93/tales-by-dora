@@ -62,32 +62,32 @@ A complete, world-class redesign and full-stack development of the **TalesByDora
 
 ## ⚡ Interactive Features
 
-* **Smart Travel Planner Wizard**: Multi-step validated form connected to Express API and persistent storage.
+* **Smart Travel Planner Wizard**: Multi-step validated form with live summary, local storage persistence, and direct WhatsApp Concierge forwarding.
 * **Interactive World Atlas**: Interactive coordinates and pins for global destinations (Maldives, Bali, Switzerland, Dubai, Italy, Thailand, Mauritius, Australia).
 * **Dora AI Concierge**: Conversational travel curator UI providing instant destination matching, budget guidance, and day-by-day pacing suggestions.
 * **Floating WhatsApp Concierge**: Instant direct connection to `+91 93549 10181` with pre-filled inquiries.
-* **Newsletter Dispatch**: Verified newsletter subscription with instant validation and disk persistence.
+* **Newsletter Dispatch**: Verified newsletter subscription with instant validation.
 
 ---
 
-## 🚀 Running the Project
+## 🚀 Running & Deploying the Project
 
-### 1. Unified Full-Stack Server (Live on Port 5000)
-Runs the Express backend API and serves the production-optimized React application:
-```bash
-npm start
-# Server live on http://localhost:5000
-```
-
-### 2. Frontend Development Mode (Vite)
+### 1. Development Mode (Vite)
 ```bash
 npm run dev
-# Vite dev server running on http://localhost:5173 (proxies /api to :5000)
+# Vite dev server running on http://localhost:5173
 ```
 
-### 3. Production Build
+### 2. Production Build
 ```bash
 npm run build
-# Outputs optimized assets to dist/
+# Outputs optimized static assets to dist/
 ```
+
+### 3. Preview Production Build
+```bash
+npm run preview
+```
+
+Ready for zero-config static deployment on **Vercel** (`vercel.json` included) or **Netlify / Cloudflare Pages** (`public/_redirects` included).
 

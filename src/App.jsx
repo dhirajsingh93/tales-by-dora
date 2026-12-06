@@ -3,7 +3,7 @@ import { Routes, Route } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import WhatsAppFloating from './components/WhatsAppFloating';
-import AITravelAssistantModal from './components/AITravelAssistantModal';
+//import AITravelAssistantModal from './components/AITravelAssistantModal';
 import ScrollToTop from './components/ScrollToTop';
 
 import HomePage from './pages/HomePage';
@@ -49,7 +49,7 @@ export default function App() {
 
       {/* Floating Concierge & AI Assistant */}
       <WhatsAppFloating />
-      <AITravelAssistantModal isOpen={aiModalOpen} onClose={() => setAiModalOpen(false)} />
+      {/* <AITravelAssistantModal isOpen={aiModalOpen} onClose={() => setAiModalOpen(false)} /> */}
 
       {/* Luxury Footer */}
       <Footer />

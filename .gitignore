@@ -24,9 +24,6 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-# Runtime server data
-server/data/*.json
-
 # Editor & OS files
 .vscode/*
 !.vscode/extensions.json

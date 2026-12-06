@@ -14,9 +14,9 @@ export const brandInfo = {
     workingHours: "Mon - Sat: 9:30 AM – 7:30 PM IST (24/7 Concierge for active travelers)"
   },
   socials: {
-    instagram: "https://www.instagram.com/talesbydora",
-    facebook: "https://www.facebook.com/talesbydora",
-    linkedin: "https://www.linkedin.com/company/talesbydora",
+    instagram: "#",
+    facebook: "#",
+    linkedin: "#",
     whatsapp: "https://wa.me/919354910181"
   },
   sustainability: {

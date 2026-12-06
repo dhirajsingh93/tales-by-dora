@@ -144,14 +144,14 @@ export default function Navbar({ onOpenAI }) {
           {/* Right Action Buttons */}
           <div className="hidden lg:flex items-center space-x-4">
             {/* AI Concierge Trigger */}
-            <button
+            {/* <button
               onClick={onOpenAI}
               className="flex items-center space-x-1.5 px-3 py-1.5 rounded-full border border-[#C6A875]/40 text-[#C6A875] hover:bg-[#C6A875]/10 text-xs tracking-wider transition-all"
               title="Dora AI Travel Assistant"
             >
               <Sparkles className="w-3.5 h-3.5 text-[#C6A875]" />
               <span className="font-medium">Dora AI</span>
-            </button>
+            </button> */}
 
             {/* Plan Journey Button */}
             <Link
@@ -164,7 +164,7 @@ export default function Navbar({ onOpenAI }) {
 
           {/* Mobile Menu & AI triggers */}
           <div className="flex items-center space-x-3 lg:hidden">
-            <button
+            {/* <button
               onClick={onOpenAI}
               className="p-2 text-[#C6A875] border border-[#C6A875]/30 rounded-full"
               aria-label="AI Concierge"
@@ -177,7 +177,7 @@ export default function Navbar({ onOpenAI }) {
               aria-label="Toggle navigation menu"
             >
               {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
-            </button>
+            </button> */}
           </div>
         </div>
       </header>
